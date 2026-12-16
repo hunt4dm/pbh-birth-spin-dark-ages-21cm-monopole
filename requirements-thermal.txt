@@ -1,0 +1,3 @@
+-r requirements.txt
+darkhistory==1.1.2.20250616
+h5py==3.16.0
