@@ -1,6 +1,6 @@
 # PBH spin and the dark-age 21 cm monopole
 
-Numerical calculations for *Probing the birth spin of primordial black holes with the dark-age 21 cm monopole*. The code follows Kerr evaporation, computes the global 21 cm signal and fits the radio foreground. The fixed Schwarzschild comparison uses four times the selected Kerr target's birth abundance.
+Numerical calculations for *Probing the birth spin of primordial black holes with the dark-age 21 cm monopole*. The code follows Kerr evaporation, computes the global 21 cm signal and fits the radio foreground. 
 
 ## Run
 
@@ -13,11 +13,11 @@ python -m emission.loss
 python -m bounds.compute
 ```
 
-The first calculation uses the supplied spectra. It writes the radio fits, abundance limits and signed residuals to `output/`. For the selected pair, `summary.json` gives **q(0,K) = 3.3490** and **q(S,K) = 0.9322** after foreground fitting. The last two commands recover the mass and spin histories and the photon and CMB bounds.
+The first calculation uses the supplied spectra. It writes the radio fits, abundance limits and signed residuals to `output/`. The last two commands recover the mass and spin histories and the photon and CMB bounds.
 
 ## Recompute the spectra
 
-See [Reproduction](REPRODUCE.md) for the optional steps using [BlackHawk 3.0](https://blackhawk.hepforge.org/) with [Hazma](https://github.com/LoganAMorrison/Hazma) tables and [DarkHistory 1.1.2](https://github.com/hongwanliu/DarkHistory). The [transfer tables](https://doi.org/10.5281/zenodo.13931543) and [Planck chains](https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_CosmoParams_base-plikHM-TTTEEE-lowl-lowE_R3.00.zip) are hosted upstream.
+See [Reproduction](REPRODUCE.md) for instructions on recomputing the spectra using [BlackHawk 3.0](https://blackhawk.hepforge.org/) with [Hazma](https://github.com/LoganAMorrison/Hazma) tables and [DarkHistory 1.1.2](https://github.com/hongwanliu/DarkHistory). The [DarkHistory transfer tables](https://doi.org/10.5281/zenodo.13931543) and [Planck chains](https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_CosmoParams_base-plikHM-TTTEEE-lowl-lowE_R3.00.zip) can be downloaded from their original sources.
 
 ## Software citations
 
