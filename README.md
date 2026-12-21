@@ -1,6 +1,6 @@
 # PBH spin and the dark-age 21 cm monopole
 
-Numerical calculations for *Probing the birth spin of primordial black holes with the dark-age 21 cm monopole*. The code follows Kerr evaporation, computes the global 21 cm signal and fits the radio foreground. 
+Numerical calculations for *Probing the birth spin of primordial black holes with the dark-age 21 cm monopole* ([arXiv:2612.30735](https://arxiv.org/abs/2612.30735)). The code follows Kerr evaporation, computes the global 21 cm signal and fits the radio foreground.
 
 ## Run
 
